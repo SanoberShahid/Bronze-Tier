@@ -1,24 +1,21 @@
 <!--
 SYNC IMPACT REPORT:
-- Version change: Initial Template -> 1.0.0
+- Version change: 1.0.0 -> 2.0.0
 - List of modified principles:
-  - Created "I. Local First"
-  - Created "II. Privacy First"
-  - Created "III. Agent Skills First"
-  - Created "IV. Human In The Loop"
-  - Created "V. File-Driven Workflow"
-  - Created "VI. Clean Architecture"
-  - Created "VII. Simplicity First (Bronze Tier Limits)"
+  - Added "VIII. No Regression"
+  - Added "IX. Functional Decomposition"
 - Added sections:
+  - "Silver Tier Expansion"
+- Updated sections:
+  - "Core Principles"
   - "Technology Stack & Coding Standards"
-  - "Development Workflow & Deliverables"
-- Removed sections: None
-- Templates requiring updates:
-  - ✅ updated: None (All templates compatible with the new constitution)
 - Follow-up TODOs: None
 -->
 
-# Personal AI Employee (Bronze Tier) Constitution
+# Personal AI Employee Constitution
+
+## Mission
+Build a Personal AI Employee that progresses from Bronze to Silver while preserving all existing functionality.
 
 ## Core Principles
 
@@ -64,10 +61,27 @@ To guarantee rapid deployment and rock-solid reliability, the Bronze Tier MUST a
 - NO MCP (Model Context Protocol) external action side-effects.
 - The ONLY active watcher permitted is a local File Watcher monitoring the Obsidian Vault.
 
+### VIII. No Regression (Silver Tier Expansion)
+Existing Bronze Tier functionality must never regress.
+
+### IX. Functional Decomposition (Silver Tier Expansion)
+Every AI capability MUST be implemented as an Agent Skill. Watchers detect events only. Skills perform reasoning. MCP servers perform external actions. Every action MUST be logged. Modular architecture only. Security before automation.
+
+## Silver Tier Expansion
+
+### Functional Scope
+- Gmail Watcher
+- WhatsApp Watcher
+- Plan generation
+- Pending Approval workflow
+- Email MCP integration
+- LinkedIn draft generation
+- Basic Scheduler
+
 ## Technology Stack & Coding Standards
 
 ### Stack Requirements
-- **Python**: Version 3.13+ MUST be used for backend and orchestrator logic.
+- **Python**: Version 3.14+ MUST be used for backend and orchestrator logic.
 - **Node.js**: Version 24+ MUST be used for JS-based tools and frontend/watcher elements (if any).
 - **Documentation**: All specifications, manuals, plans, and reports MUST be written in Markdown.
 
@@ -76,6 +90,9 @@ To guarantee rapid deployment and rock-solid reliability, the Bronze Tier MUST a
 - **Style Compliance**: All Python code MUST conform to PEP8 guidelines and pass local linters.
 - **SOLID Principles**: Object-oriented designs MUST adhere strictly to SOLID principles, favoring composition over inheritance.
 - **DRY & KISS**: Avoid premature optimization and code duplication. Keep implementations direct and simple.
+- **Logging**: Comprehensive, structured logging is MANDATORY for all actions.
+- **Testing**: Unit tests are MANDATORY for all new and existing features to ensure reliability.
+- **Modular Packages**: Strict modularity is required for maintainability.
 
 ## Development Workflow & Deliverables
 
@@ -96,4 +113,4 @@ To be considered complete, every feature/version delivery MUST provide:
 ## Governance
 This Constitution is the supreme authority governing the Personal AI Employee project. Every architectural decision, implementation plan, and pull request MUST verify compliance against these principles. Any complexity introduced MUST be explicitly justified. All amendments to this Constitution require updating the version number, ratification date, and a detailed Sync Impact Report prepended to this file.
 
-**Version**: 1.0.0 | **Ratified**: 2026-07-18 | **Last Amended**: 2026-07-18
+**Version**: 2.0.0 | **Ratified**: 2026-07-24 | **Last Amended**: 2026-07-24
